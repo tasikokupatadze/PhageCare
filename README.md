@@ -93,7 +93,7 @@ So the direction of the effect is consistent across splits, but its size moves a
 
 ## Reproducing it
 
-The notebook is `PhageCare_host_genus_pilot.ipynb`. It currently lives in Colab and is not in this repository yet.
+The notebook is `PhageCare_host_genus_pilot.ipynb`. [Open it in Colab](https://colab.research.google.com/github/tasikokupatadze/PhageCare/blob/main/PhageCare_host_genus_pilot.ipynb).
 
 Cells 1–3 and cell 6 run on CPU in seconds and reproduce every measured number above. The checked sequences, similarity matrix, fold assignments and exclusion list are embedded in the notebook as a base64 ZIP with a SHA-256 check, so there is nothing to download. Outputs are written to `PhageCare_host_genus_outputs/`: `metadata.csv`, `exclusions.csv`, `viridic_percent.csv`, `folds.csv`, `fixed.fna`, `predictions.csv`, `results.csv`, `repeat_heldout.csv`, `repeat_summary.csv`.
 
