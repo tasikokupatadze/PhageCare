@@ -1,0 +1,33 @@
+quantity,estimate,ci95_low,ci95_high
+"original 70% split | 6-mer | grouped accuracy, all 90",91.1,76.5,100.0
+"original 70% split | 6-mer | grouped accuracy, 60 genomes",86.7,65.6,100.0
+"original 70% split | 6-mer | drop random to grouped, all 90 (points)",8.9,0.0,24.2
+"original 70% split | Nearest relative | grouped accuracy, all 90",86.7,71.6,97.6
+"original 70% split | Nearest relative | grouped accuracy, 60 genomes",80.0,60.4,95.8
+"original 70% split | Nearest relative | drop random to grouped, all 90 (points)",13.3,2.6,28.2
+"original 70% split | 6-mer minus lookup | grouped accuracy, all 90 (points)",4.4,-14.0,23.4
+"original 70% split | 6-mer minus lookup | grouped accuracy, 60 genomes (points)",6.7,-21.1,33.3
+"70% grouping, ten assignments | 6-mer | grouped accuracy, all 90",91.0,78.9,98.1
+"70% grouping, ten assignments | 6-mer | grouped accuracy, 60 genomes",86.5,70.2,96.8
+"70% grouping, ten assignments | 6-mer | drop random to grouped, all 90 (points)",8.4,1.7,20.3
+"70% grouping, ten assignments | Nearest relative | grouped accuracy, all 90",96.6,93.5,98.8
+"70% grouping, ten assignments | Nearest relative | grouped accuracy, 60 genomes",94.8,91.2,97.8
+"70% grouping, ten assignments | Nearest relative | drop random to grouped, all 90 (points)",2.9,1.1,5.3
+"70% grouping, ten assignments | 6-mer minus lookup | grouped accuracy, all 90 (points)",-5.6,-17.1,1.1
+"70% grouping, ten assignments | 6-mer minus lookup | grouped accuracy, 60 genomes (points)",-8.3,-24.7,1.7
+"50% grouping, ten assignments | 6-mer | grouped accuracy, all 90",74.8,55.1,90.0
+"50% grouping, ten assignments | 6-mer | grouped accuracy, 60 genomes",62.2,37.8,82.8
+"50% grouping, ten assignments | 6-mer | drop random to grouped, all 90 (points)",24.7,9.6,43.8
+"50% grouping, ten assignments | Nearest relative | grouped accuracy, all 90",86.0,71.3,96.0
+"50% grouping, ten assignments | Nearest relative | grouped accuracy, 60 genomes",79.5,60.0,93.4
+"50% grouping, ten assignments | Nearest relative | drop random to grouped, all 90 (points)",13.4,4.4,26.8
+"50% grouping, ten assignments | 6-mer minus lookup | grouped accuracy, all 90 (points)",-11.2,-24.2,-1.9
+"50% grouping, ten assignments | 6-mer minus lookup | grouped accuracy, 60 genomes (points)",-17.3,-34.3,-3.7
+"10% grouping, ten assignments | 6-mer | grouped accuracy, all 90",63.7,39.6,85.9
+"10% grouping, ten assignments | 6-mer | grouped accuracy, 60 genomes",45.5,23.1,73.2
+"10% grouping, ten assignments | 6-mer | drop random to grouped, all 90 (points)",35.8,13.2,59.3
+"10% grouping, ten assignments | Nearest relative | grouped accuracy, all 90",76.0,55.8,93.1
+"10% grouping, ten assignments | Nearest relative | grouped accuracy, 60 genomes",64.2,41.9,88.3
+"10% grouping, ten assignments | Nearest relative | drop random to grouped, all 90 (points)",23.4,6.7,43.1
+"10% grouping, ten assignments | 6-mer minus lookup | grouped accuracy, all 90 (points)",-12.3,-30.5,1.1
+"10% grouping, ten assignments | 6-mer minus lookup | grouped accuracy, 60 genomes (points)",-18.7,-43.2,1.7

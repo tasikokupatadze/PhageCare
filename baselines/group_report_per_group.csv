@@ -1,0 +1,25 @@
+group,n,host,phage_genus,"6-mer: wrong, original grouped split","6-mer: % wrong, ten repeats","Nearest relative: wrong, original grouped split","Nearest relative: % wrong, ten repeats"
+1,1,Lactococcus,Sandinevirus,0,0.0,0,0.0
+2,1,Lactococcus,Sandinevirus,0,0.0,0,0.0
+3,2,Lactococcus,Teubervirus,0,0.0,0,0.0
+4,12,Lactococcus,Skunavirus,0,0.0,0,0.0
+5,1,Lactococcus,Vedamuthuvirus,0,0.0,0,0.0
+6,11,Lactococcus,Ceduovirus,0,0.0,0,0.0
+7,5,Microbacterium,Ilzatvirus,0,10.0,4,16.0
+8,5,Arthrobacter,Bridgettevirus,5,20.0,0,0.0
+9,5,Arthrobacter,Coralvirus,0,90.0,0,4.0
+10,5,Microbacterium,Krampusvirus,0,0.0,2,8.0
+11,1,Microbacterium,Dismasvirus,0,20.0,1,20.0
+12,2,Arthrobacter,Gordonvirus,0,0.0,0,0.0
+13,3,Arthrobacter,Gordonvirus,0,0.0,0,0.0
+14,5,Microbacterium,Quhwahvirus,0,0.0,0,0.0
+15,7,Arthrobacter,Yangvirus,0,0.0,0,0.0
+16,5,Microbacterium,Squashvirus,0,0.0,0,6.0
+17,4,Microbacterium,Dismasvirus,0,20.0,4,20.0
+18,5,Microbacterium,Paopuvirus,0,10.0,0,4.0
+19,1,Arthrobacter,Gordonvirus,0,0.0,0,0.0
+20,2,Lactococcus,Audreyjarvisvirus,0,0.0,0,0.0
+21,1,Arthrobacter,Manhattanvirus,0,0.0,0,0.0
+22,2,Arthrobacter,Manhattanvirus,0,0.0,0,0.0
+23,3,Arthrobacter,Nanditavirus,3,20.0,1,6.7
+24,1,Arthrobacter,Manhattanvirus,0,0.0,0,0.0

@@ -1,0 +1,9 @@
+split,method,acc_original_%,macroF1_original,macroF1_60genomes_original,acc_ten_repeats_median_%,macroF1_ten_repeats_median,macroF1_ten_repeats_range,macroF1_60genomes_ten_repeats_median
+70% grouping,6-mer,91.1,0.91,0.864,93.3,0.933,0.796-0.967,0.9
+70% grouping,Nearest relative,86.7,0.863,0.794,97.2,0.972,0.920-1.000,0.958
+70% grouping,GC only,62.2,0.6,0.401,64.4,0.625,0.542-0.696,0.444
+70% grouping,Training majority,30.0,0.225,0.286,24.4,0.212,0.173-0.251,0.3
+random,6-mer,100.0,1.0,1.0,100.0,1.0,0.944-1.000,1.0
+random,Nearest relative,100.0,1.0,1.0,100.0,1.0,0.944-1.000,1.0
+random,GC only,62.2,0.6,0.401,62.2,0.6,0.600-0.630,0.401
+random,Training majority,33.3,0.167,0.333,33.3,0.167,0.167-0.167,0.333
