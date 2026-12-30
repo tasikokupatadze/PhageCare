@@ -1,0 +1,21 @@
+condition,quantity,estimate,ci95_low,ci95_high
+"70% grouping, ten assignments  [PRIMARY]","Evo grouped accuracy, all 90",91.0,78.8,98.0
+"70% grouping, ten assignments  [PRIMARY]","Evo minus 6-mer, all 90 (points)",0.0,0.0,0.0
+"70% grouping, ten assignments  [PRIMARY]","Evo minus nearest relative, all 90 (points)",-5.6,-17.4,1.3
+"70% grouping, ten assignments  [PRIMARY]","Evo minus 6-mer, 60 genomes (points)",0.0,0.0,0.0
+"70% grouping, ten assignments  [PRIMARY]","Evo drop random to grouped, all 90 (points)",8.4,1.6,20.6
+"50% grouping, ten assignments","Evo grouped accuracy, all 90",74.8,54.8,90.3
+"50% grouping, ten assignments","Evo minus 6-mer, all 90 (points)",0.0,0.0,0.0
+"50% grouping, ten assignments","Evo minus nearest relative, all 90 (points)",-11.2,-24.0,-1.9
+"50% grouping, ten assignments","Evo minus 6-mer, 60 genomes (points)",0.0,0.0,0.0
+"50% grouping, ten assignments","Evo drop random to grouped, all 90 (points)",24.7,9.6,44.1
+"10% grouping, ten assignments","Evo grouped accuracy, all 90",63.7,40.4,85.7
+"10% grouping, ten assignments","Evo minus 6-mer, all 90 (points)",0.0,0.0,0.0
+"10% grouping, ten assignments","Evo minus nearest relative, all 90 (points)",-12.3,-30.9,1.2
+"10% grouping, ten assignments","Evo minus 6-mer, 60 genomes (points)",0.0,0.0,0.0
+"10% grouping, ten assignments","Evo drop random to grouped, all 90 (points)",35.8,13.5,59.0
+original 70% split (exploratory),"Evo grouped accuracy, all 90",91.1,76.4,100.0
+original 70% split (exploratory),"Evo minus 6-mer, all 90 (points)",0.0,0.0,0.0
+original 70% split (exploratory),"Evo minus nearest relative, all 90 (points)",4.4,-13.6,22.4
+original 70% split (exploratory),"Evo minus 6-mer, 60 genomes (points)",0.0,0.0,0.0
+original 70% split (exploratory),"Evo drop random to grouped, all 90 (points)",8.9,0.0,24.3
