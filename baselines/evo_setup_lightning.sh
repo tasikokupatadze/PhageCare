@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Installs what the frozen Evo 1 extraction needs on a GPU machine outside Colab (e.g. a Lightning AI Studio).
+# Installs what the frozen Evo 1 extraction needs on a GPU machine outside Colab (a Lightning AI Studio, Vast.ai, RunPod, a lab server).
 # It mirrors the install steps in the notebook's cell 8 and reads the pinned Evo revision from the notebook.
 # Not yet tested on a GPU. If a step fails, keep the first error and the printed versions.
 set -euo pipefail
@@ -33,8 +33,10 @@ import importlib.util, importlib.metadata as md, sys
 from packaging.version import Version
 ok = importlib.util.find_spec('flash_attn') is not None and Version(md.version('flash-attn')) <= Version('2.7.4.post0')
 sys.exit(0 if ok else 1)"; then
+  command -v nvcc >/dev/null 2>&1 || echo "WARNING: nvcc (CUDA toolkit) not found. FlashAttention may need to compile and then needs it: use a PyTorch '*-devel' image or install the CUDA toolkit."
   pip install ninja packaging psutil
-  MAX_JOBS=2 pip install --no-build-isolation flash-attn==2.7.3
+  # MAX_JOBS sets how many compile jobs run at once (default 2, which is safe but slow). Each job can use several GB of RAM.
+  MAX_JOBS="${MAX_JOBS:-2}" pip install --no-build-isolation flash-attn==2.7.3
 fi
 
 echo "== Evo implementation pinned at ${CODE_REV}"
